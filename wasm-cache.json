@@ -32,43 +32,43 @@
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.pak",
-"size": 9326236,
-"sha1": "b80660a0ed2f6fce0d0f638644a679a69b04dd78",
+"size": 9330972,
+"sha1": "d2d5b47e1d38c6c348e9b245b707d7586a965669",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas",
-"size": 49754128,
-"sha1": "5d41e084ea4e889071433f298def5bbc43f65a32",
+"size": 42541312,
+"sha1": "0e94886457e4fca32b2e10c538d81ecd5876eff8",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.utoc",
-"size": 132343,
-"sha1": "2ad55316b9c978614820a0d6b75a646221b85576",
+"size": 138418,
+"sha1": "50f73bebece681bbe77b69d1016dc3a2d4876ad9",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.pak",
-"size": 9326236,
-"sha1": "e608a44b1684a65c3aa34906f7cf1ca603377eb8",
+"size": 9330972,
+"sha1": "f1ce39ced360996aac8cad18dad1612d2884a6a6",
 "br": 0,
 "set": "bc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas",
-"size": 53117296,
-"sha1": "a394adcbe8a637ec1efaf95fd6a13ce2a21895ea",
+"size": 46044080,
+"sha1": "198656faf734b64ff1693c33437b812d0eed51ea",
 "br": 0,
 "set": "bc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.utoc",
-"size": 133183,
-"sha1": "58a21341402618d7dae1217a5b9b4c993f360ddb",
+"size": 139342,
+"sha1": "4c5040e27c7f2c3dc7039c059f5aa14ab10bebaa",
 "br": 0,
 "set": "bc"
 },
@@ -86,8 +86,8 @@
 },
 {
 "url": "Baseline_SW5/Content/ShaderArchive-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
-"size": 3659757,
-"sha1": "c28524adcf00f1fecac68b15833c252d78b870d4",
+"size": 3715504,
+"sha1": "b03ef975cca13078896921158bdf030b03c62450",
 "br": 0,
 "tier": "deferred"
 },
@@ -100,8 +100,8 @@
 },
 {
 "url": "Baseline_SW5/Content/ShaderTypeInfo-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
-"size": 11696,
-"sha1": "cc843634931fe6e8997b63570caa779054782088",
+"size": 12040,
+"sha1": "198b94761c193c5d77e56a8c00e8ce8fe1eace42",
 "br": 0,
 "tier": "deferred"
 },
