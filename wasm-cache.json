@@ -1,0 +1,139 @@
+[
+{
+"url": "Baseline_SW5/Binaries/Wasm/Baseline_SW5-Wasm-Shipping.js",
+"size": 278091,
+"sha1": "c0aa5a53ec6b48dfb31d0d54eb460cfdbffa248b",
+"br": 0
+},
+{
+"url": "Baseline_SW5/Binaries/Wasm/Baseline_SW5-Wasm-Shipping.wasm",
+"size": 154923101,
+"sha1": "a9e8cd7fcebe84d80f3f89a1ed031ee6b9ea78a5",
+"br": 0,
+"code": "1e08b4a634e846e2b816c7d42341134b01c79ad7",
+"parts": [
+{
+"url": "Baseline_SW5/Binaries/Wasm/Baseline_SW5-Wasm-Shipping.wasm.0",
+"sha1": "edaec8d178fd45890f961ca05b2bf8152b11645d"
+},
+{
+"url": "Baseline_SW5/Binaries/Wasm/Baseline_SW5-Wasm-Shipping.wasm.1",
+"sha1": "cf2b8b36610a48ff2b67a2b625edeb6961917130"
+},
+{
+"url": "Baseline_SW5/Binaries/Wasm/Baseline_SW5-Wasm-Shipping.wasm.2",
+"sha1": "89a41c3b49d035bc5fcf4c903a739340d6598c7e"
+},
+{
+"url": "Baseline_SW5/Binaries/Wasm/Baseline_SW5-Wasm-Shipping.wasm.3",
+"sha1": "e0600965c6eaeb1723e8122ca0292af9d6082e59"
+}
+]
+},
+{
+"url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.pak",
+"size": 9326209,
+"sha1": "2712c01852d6bc82ab6716cebbee16f8fc6b6ffa",
+"br": 0,
+"set": "astc"
+},
+{
+"url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas",
+"size": 49756064,
+"sha1": "24547b7e83c30dbad5e6d204844effc79a1d862e",
+"br": 0,
+"set": "astc"
+},
+{
+"url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.utoc",
+"size": 132343,
+"sha1": "d8015d687a25da50d8c0f1951b1760afb3da3528",
+"br": 0,
+"set": "astc"
+},
+{
+"url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.pak",
+"size": 9326209,
+"sha1": "d18a3770055b459674177b1ce063dbb38294381a",
+"br": 0,
+"set": "bc"
+},
+{
+"url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas",
+"size": 53119232,
+"sha1": "92f6dc1d98dc17007a88c43b9183af9c561c0903",
+"br": 0,
+"set": "bc"
+},
+{
+"url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.utoc",
+"size": 133183,
+"sha1": "ccb8253b6f32f4fef0135debce7bc462a0ae7f22",
+"br": 0,
+"set": "bc"
+},
+{
+"url": "Baseline_SW5/Content/Paks/global.ucas",
+"size": 16,
+"sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff",
+"br": 0
+},
+{
+"url": "Baseline_SW5/Content/Paks/global.utoc",
+"size": 206,
+"sha1": "feefe947075479c18ecefc4229e5e36a5e043313",
+"br": 0
+},
+{
+"url": "Baseline_SW5/Content/ShaderArchive-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
+"size": 3659762,
+"sha1": "51832104e431a4086fe47b870b00a121e8af4af3",
+"br": 0,
+"set": "bc",
+"tier": "deferred"
+},
+{
+"url": "Baseline_SW5/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
+"size": 6137802,
+"sha1": "8afa1217b880ff72cc512b60d008dac08c91c67d",
+"br": 0,
+"set": "bc",
+"tier": "deferred"
+},
+{
+"url": "Baseline_SW5/Content/ShaderTypeInfo-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
+"size": 11696,
+"sha1": "46b6bbd60352dec52af67cb4f6873c375813460b",
+"br": 0,
+"set": "bc",
+"tier": "deferred"
+},
+{
+"url": "Baseline_SW5/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
+"size": 24692,
+"sha1": "3e18ca980967d3bb5a6fc2565b6a737ee978181b",
+"br": 0,
+"set": "bc",
+"tier": "deferred"
+},
+{
+"url": "Engine/Config/StagedBuild_Baseline_SW5.ini",
+"size": 3,
+"sha1": "57218c316b6921e2cd61027a2387edc31a2d9471",
+"br": 0
+},
+{
+"url": "Engine/Content/Renderer/TessellationTable.bin",
+"size": 259568,
+"sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72",
+"br": 0
+},
+{
+"url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin",
+"size": 908072,
+"sha1": "a2f83b749a58f7d98540641a7003d3b1f3078520",
+"br": 0,
+"set": "bc",
+"tier": "deferred"
+}
+]
