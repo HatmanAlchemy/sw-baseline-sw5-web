@@ -32,71 +32,57 @@
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.pak",
-"size": 9344894,
-"sha1": "b7944db8de242ec426adf41c5fcb38e90aa34263",
+"size": 9344868,
+"sha1": "68f8742b00afbbbf60ee9fe9f48879c72c61fac8",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas",
-"size": 126656880,
-"sha1": "5350de4e06ad030bd8497ecdfcd9188f33c0498c",
+"size": 97483392,
+"sha1": "5544f8ed01e4d0ba018eb39c981178b00966d617",
 "br": 0,
-"set": "astc",
-"parts": [
-{
-"url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas.0",
-"sha1": "db1c5186efd8acc133bb1667a207719013b8b62d"
-},
-{
-"url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas.1",
-"sha1": "393bdf5cfc235f46936c65c92c0c9392cbacde36"
-},
-{
-"url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas.2",
-"sha1": "254eb8cbd0f756d5e5bdf049e6211fec99191255"
-}
-]
+"set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.utoc",
-"size": 206619,
-"sha1": "d527d25e8102d8b7a769cc12fc97cc9a75e38492",
+"size": 192136,
+"sha1": "fb05db56dc5b5a2d72c8201ecafc7370f4fa6d78",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.pak",
-"size": 9344894,
-"sha1": "6a777b7bac89a434677047939bd17394eb600845",
+"size": 9344868,
+"sha1": "13257e1de99bf72cf1453b317e08c955cafe0a5e",
 "br": 0,
 "set": "bc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas",
-"size": 137907008,
-"sha1": "7824d78db7675ba3eedeae4d781fec0f191f301e",
+"size": 107988208,
+"sha1": "d376f8c117ec00cfd33dbe17ca58a28b905b8264",
 "br": 0,
 "set": "bc",
 "parts": [
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas.0",
-"sha1": "e8d5f7dd85f1769a104284f88b8fafbbe60eb7fd"
+"sha1": "e8baa420529990bac2c92798768d39cdd0be81d5"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas.1",
-"sha1": "73212cddb2920d55184c7245e0cba205b00aad93"
+"sha1": "0fe4a1794777eb058b676de84e234bb97c238567"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas.2",
-"sha1": "e49e3a361859123c21e1aa21f59411300a115493"
+"sha1": "ea05ca4db1cfaf6c1a3df94061cbb539a4e2a4c1"
 }
 ]
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.utoc",
-"size": 210207,
-"sha1": "71e32d1366281da225bc6f6cac381abbf96a4fc9",
+"size": 194884,
+"sha1": "fdfd427bd42954fbb4de628fa283e99f828c4615",
 "br": 0,
 "set": "bc"
 },
