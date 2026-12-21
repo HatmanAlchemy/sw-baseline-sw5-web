@@ -1,7 +1,7 @@
 {
   "version": 1,
   "sets": [
-    {"name": "bc", "features": ["texture-compression-bc"], "only": ["Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.pak", "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas", "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.utoc", "Baseline_SW5/Content/ShaderArchive-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "Baseline_SW5/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "Baseline_SW5/Content/ShaderTypeInfo-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "Baseline_SW5/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin"]},
-    {"name": "astc", "features": ["texture-compression-astc"], "folder": "ASTC", "files": ["Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.pak", "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas", "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.utoc"], "mobileOnly": true, "desktopKept": ["Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin"]}
+    {"name": "bc", "features": ["texture-compression-bc"], "only": ["Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.pak", "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas", "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.utoc"]},
+    {"name": "astc", "features": ["texture-compression-astc"], "folder": "ASTC", "files": ["Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.pak", "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas", "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.utoc"]}
   ]
 }

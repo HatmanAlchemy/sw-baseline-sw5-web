@@ -32,43 +32,43 @@
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.pak",
-"size": 9326209,
-"sha1": "2712c01852d6bc82ab6716cebbee16f8fc6b6ffa",
+"size": 9326236,
+"sha1": "b80660a0ed2f6fce0d0f638644a679a69b04dd78",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas",
-"size": 49756064,
-"sha1": "24547b7e83c30dbad5e6d204844effc79a1d862e",
+"size": 49754128,
+"sha1": "5d41e084ea4e889071433f298def5bbc43f65a32",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.utoc",
 "size": 132343,
-"sha1": "d8015d687a25da50d8c0f1951b1760afb3da3528",
+"sha1": "2ad55316b9c978614820a0d6b75a646221b85576",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.pak",
-"size": 9326209,
-"sha1": "d18a3770055b459674177b1ce063dbb38294381a",
+"size": 9326236,
+"sha1": "e608a44b1684a65c3aa34906f7cf1ca603377eb8",
 "br": 0,
 "set": "bc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas",
-"size": 53119232,
-"sha1": "92f6dc1d98dc17007a88c43b9183af9c561c0903",
+"size": 53117296,
+"sha1": "a394adcbe8a637ec1efaf95fd6a13ce2a21895ea",
 "br": 0,
 "set": "bc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.utoc",
 "size": 133183,
-"sha1": "ccb8253b6f32f4fef0135debce7bc462a0ae7f22",
+"sha1": "58a21341402618d7dae1217a5b9b4c993f360ddb",
 "br": 0,
 "set": "bc"
 },
@@ -86,10 +86,9 @@
 },
 {
 "url": "Baseline_SW5/Content/ShaderArchive-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
-"size": 3659762,
-"sha1": "51832104e431a4086fe47b870b00a121e8af4af3",
+"size": 3659757,
+"sha1": "c28524adcf00f1fecac68b15833c252d78b870d4",
 "br": 0,
-"set": "bc",
 "tier": "deferred"
 },
 {
@@ -97,15 +96,13 @@
 "size": 6137802,
 "sha1": "8afa1217b880ff72cc512b60d008dac08c91c67d",
 "br": 0,
-"set": "bc",
 "tier": "deferred"
 },
 {
 "url": "Baseline_SW5/Content/ShaderTypeInfo-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
 "size": 11696,
-"sha1": "46b6bbd60352dec52af67cb4f6873c375813460b",
+"sha1": "cc843634931fe6e8997b63570caa779054782088",
 "br": 0,
-"set": "bc",
 "tier": "deferred"
 },
 {
@@ -113,7 +110,6 @@
 "size": 24692,
 "sha1": "3e18ca980967d3bb5a6fc2565b6a737ee978181b",
 "br": 0,
-"set": "bc",
 "tier": "deferred"
 },
 {
@@ -133,7 +129,6 @@
 "size": 908072,
 "sha1": "a2f83b749a58f7d98540641a7003d3b1f3078520",
 "br": 0,
-"set": "bc",
 "tier": "deferred"
 }
 ]
