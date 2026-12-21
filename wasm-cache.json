@@ -32,57 +32,43 @@
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.pak",
-"size": 9344868,
-"sha1": "68f8742b00afbbbf60ee9fe9f48879c72c61fac8",
+"size": 9344869,
+"sha1": "d462d1548cba0d3357b2a05a7da0c713a30a7eb8",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas",
-"size": 97483392,
-"sha1": "5544f8ed01e4d0ba018eb39c981178b00966d617",
+"size": 71631904,
+"sha1": "468f346092d79b946dbfe8e43e76b2daaa27c26f",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.utoc",
-"size": 192136,
-"sha1": "fb05db56dc5b5a2d72c8201ecafc7370f4fa6d78",
+"size": 180652,
+"sha1": "bd7a7b61dae20091a739ca6f2c69ae233490bbdb",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.pak",
-"size": 9344868,
-"sha1": "13257e1de99bf72cf1453b317e08c955cafe0a5e",
+"size": 9344869,
+"sha1": "9ac8f5123bc73a227e353bd6e8125382067766a4",
 "br": 0,
 "set": "bc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas",
-"size": 107988208,
-"sha1": "d376f8c117ec00cfd33dbe17ca58a28b905b8264",
+"size": 77572992,
+"sha1": "3990a10f76c57f229890fcead3f2e9ecd8d51d8c",
 "br": 0,
-"set": "bc",
-"parts": [
-{
-"url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas.0",
-"sha1": "e8baa420529990bac2c92798768d39cdd0be81d5"
-},
-{
-"url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas.1",
-"sha1": "0fe4a1794777eb058b676de84e234bb97c238567"
-},
-{
-"url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas.2",
-"sha1": "ea05ca4db1cfaf6c1a3df94061cbb539a4e2a4c1"
-}
-]
+"set": "bc"
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.utoc",
-"size": 194884,
-"sha1": "fdfd427bd42954fbb4de628fa283e99f828c4615",
+"size": 181516,
+"sha1": "fe041a6555a45a7a4713997a2c93f16a09797d40",
 "br": 0,
 "set": "bc"
 },
