@@ -1,7 +1,0 @@
-{
-  "version": 1,
-  "sets": [
-    {"name": "bc", "features": ["texture-compression-bc"], "only": ["Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.pak", "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas", "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.utoc"]},
-    {"name": "astc", "features": ["texture-compression-astc"], "folder": "ASTC", "files": ["Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.pak", "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas", "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.utoc"]}
-  ]
-}

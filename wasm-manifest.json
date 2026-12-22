@@ -1,17 +1,9 @@
 [
-  {"path": "/Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.pak", "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.pak", "size": 9344856, "sha1": "fd4732ec6edc09204e1c2f3d3fecebd6ee6e0c52", "set": "astc"},
-  {"path": "/Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas", "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.ucas", "size": 71631680, "sha1": "ada559e9e9ca2c9ea463412ffdfff6b61287d698", "set": "astc"},
-  {"path": "/Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.utoc", "url": "Baseline_SW5/Content/Paks/ASTC/Baseline_SW5-Wasm_ASTC.utoc", "size": 180652, "sha1": "0b6a42d6fb22c798c33a9e4a97fa26cabbb29a0e", "set": "astc"},
-  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.pak", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.pak", "size": 9344856, "sha1": "b55e42d7785a38b3e3382fcd789bba758097f895", "set": "bc"},
-  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.ucas", "size": 77561824, "sha1": "b2437e846008e61599dfef9f3689858ebc3f6ca3", "set": "bc"},
-  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.utoc", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm.utoc", "size": 181516, "sha1": "e23d479d41ac5074551e5bcb8467741591e84ba2", "set": "bc"},
+  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.pak", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.pak", "size": 9331826, "sha1": "acd76078a774c506b5bfd084084db167ca0f30d3"},
+  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.ucas", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.ucas", "size": 43628176, "sha1": "a0d94b96831b6fe8ceca3037afcc98c0fb27ca96"},
+  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.utoc", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.utoc", "size": 139894, "sha1": "fa3f5603aafeb32593185e3b2b04f17fa6955718"},
   {"path": "/Baseline_SW5/Content/Paks/global.ucas", "url": "Baseline_SW5/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
   {"path": "/Baseline_SW5/Content/Paks/global.utoc", "url": "Baseline_SW5/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"},
-  {"path": "/Baseline_SW5/Content/ShaderArchive-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "Baseline_SW5/Content/ShaderArchive-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 5168618, "sha1": "0271b48f2728a3a6227373f5606fb1a3126ef2b2", "tier": "deferred"},
-  {"path": "/Baseline_SW5/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "Baseline_SW5/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 6137802, "sha1": "8afa1217b880ff72cc512b60d008dac08c91c67d", "tier": "deferred"},
-  {"path": "/Baseline_SW5/Content/ShaderTypeInfo-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "Baseline_SW5/Content/ShaderTypeInfo-Baseline_SW5-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 16020, "sha1": "8984deecd89fe0eb0cff0f7a849af3785e112bad", "tier": "deferred"},
-  {"path": "/Baseline_SW5/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "Baseline_SW5/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 24692, "sha1": "3e18ca980967d3bb5a6fc2565b6a737ee978181b", "tier": "deferred"},
   {"path": "/Engine/Config/StagedBuild_Baseline_SW5.ini", "url": "Engine/Config/StagedBuild_Baseline_SW5.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
-  {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"},
-  {"path": "/Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 908072, "sha1": "a2f83b749a58f7d98540641a7003d3b1f3078520", "tier": "deferred"}
+  {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"}
 ]

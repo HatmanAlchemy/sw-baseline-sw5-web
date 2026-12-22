@@ -32,7 +32,7 @@
 <!-- what a link's ?args= may pass: all, safe (a /Game/ map and the page's switches) or off; UAT writes all in Development,
      safe in Test and Shipping (setting QueryArgs) -->
 <meta name="ue-query-args" content="safe">
-<meta name="ue-max-dpr" content="2.000000">
+<meta name="ue-max-dpr" content="1.4">
 <!-- A phone's or tablet's canvas: at least this many device pixels per CSS pixel (at most the device's), the density a native
      mobile build gives the game, so touch controls laid out in pixels cover the same part of the screen; the 3D scene keeps
      the ue-max-dpr resolution (wasm-loader.js). 1 gives a touch screen the ue-max-dpr canvas, as before -->
@@ -86,7 +86,7 @@
      allow), the line non-Chrome browsers read (empty: the built-in one; "none": no line); arguments for one browser only -->
 <meta name="ue-min-cpus" content="4">
 <meta name="ue-min-memory-gb" content="8">
-<meta name="ue-texture-formats" content="texture-compression-bc">
+<meta name="ue-texture-formats" content="texture-compression-astc">
 <meta name="ue-mobile" content="warn">
 <!-- The lowest GPU limits the game's shaders need, below which the check stops with a message ("maxStorageBuffersPerShaderStage=12,
      maxSampledTexturesPerShaderStage=20"; empty: none). The engine's own (maxStorageBuffersPerShaderStage=9) apply whatever this says -->
@@ -293,7 +293,6 @@ td:first-child{white-space:nowrap;color:var(--accent);width:1%}
 <!-- The packager's tags that come after staging (-WasmAddTextureSet's ue-texture-sets) go on the line after this marker:
      a page template needs exactly one, in its head (WasmPlatform.Automation.cs PlaceAtHeadMarker) -->
 <!--UE_HEAD_INJECT-->
-<meta name="ue-texture-sets" content="bc=texture-compression-bc;astc=texture-compression-astc">
 <meta name="ue-audio-thread" content="1">
 <meta name="ue-audio-thread-ios26" content="0">
 <meta name="ue-memory64" content="lowered">
