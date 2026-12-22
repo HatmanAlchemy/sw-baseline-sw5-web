@@ -32,20 +32,20 @@
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.pak",
-"size": 9332071,
-"sha1": "69d9cb67f6f19c19172606646b7ded175b3b0fdd",
+"size": 9330413,
+"sha1": "44f7098e3d46197105d29d551b92db0457a3b1ea",
 "br": 0
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.ucas",
-"size": 44483072,
-"sha1": "1d8cc63fcf4839660ac4ba5dbb26d35d8f222850",
+"size": 40683744,
+"sha1": "ff278a80a69aa2e416fc4706a31654d3d0ef5d08",
 "br": 0
 },
 {
 "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.utoc",
-"size": 140787,
-"sha1": "e1b03cc1dc6b0a2b0e9f41a22954557bcc499e7c",
+"size": 140565,
+"sha1": "c3b392d74104cb6258e62649876c8fa213ecfe3c",
 "br": 0
 },
 {
