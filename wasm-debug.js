@@ -5,8 +5,8 @@
   const panel = document.createElement('div');
   panel.id = 'ue-debug';
   panel.setAttribute('aria-hidden', 'true');
-  panel.style.cssText = 'position:fixed;right:8px;bottom:8px;z-index:9;max-width:min(520px,calc(100vw - 16px));max-height:60vh;overflow:auto;'
-    + 'background:#000c;color:#d8f0d8;font:12px/1.35 ui-monospace,Consolas,monospace;padding:8px 10px;border-radius:6px;white-space:pre-wrap;pointer-events:auto';
+  panel.style.cssText = 'position:fixed;left:8px;top:8px;z-index:9;max-width:min(360px,calc(100vw - 16px));max-height:45vh;overflow:auto;'
+    + 'background:#000c;color:#d8f0d8;font:10px/1.35 ui-monospace,Consolas,monospace;padding:8px 10px;border-radius:6px;white-space:pre-wrap;pointer-events:none';
   document.body.appendChild(panel);
   const frames = [];
   let last = 0;
@@ -36,11 +36,11 @@
     const fps = sum ? (recent.length * 1000 / sum).toFixed(1) : '-';
     const worst = recent.length ? Math.max(...recent).toFixed(1) : '-';
     const marks = Object.entries((window.__harness && window.__harness.timings) || {}).map(([k, v]) => k + ' ' + v).join('  ');
-    const lines = (typeof engineLines !== 'undefined' ? engineLines : []).slice(-8).join('\n');
+    const lines = (typeof engineLines !== 'undefined' ? engineLines : []).slice(-3).join('\n');
     panel.textContent = `UE debug (Ctrl+Alt+D)\nfps ${fps}  worst ${worst} ms  cover ${typeof coverState !== 'undefined' ? coverState : '?'}  wasm ${memory()}\n`
       + `gpu ${typeof gpuMem !== 'undefined' && gpuMem.summary ? gpuMem.summary() : 'n/a'}\n`
       + `tier ${typeof runningTier === 'function' ? runningTier() : '?'}  canvas ${(document.querySelector('canvas') || {}).width || '?'}x${(document.querySelector('canvas') || {}).height || '?'}  scene dpr ${(document.querySelector('meta[name="ue-max-dpr"]') || {}).content || '?'}  screen dpr ${(document.querySelector('meta[name="ue-touch-dpr"]') || {}).content || '?'}\n`
-      + `marks ${marks}\nsw ${sw}\n--- engine\n${lines}`;
+      + `--- engine\n${lines}`;
   };
   setInterval(render, 500);
   setInterval(refreshSw, 5000);
@@ -79,5 +79,6 @@
     try { await navigator.clipboard.writeText(text); b.textContent = 'Copied ' + keep.length + ' - paste it to Claude'; }
     catch (e) { const ta = document.createElement('textarea'); ta.value = text; ta.style.cssText = 'position:fixed;inset:10% 5%;z-index:11;width:90%;height:70%'; document.body.appendChild(ta); ta.focus(); ta.select(); b.textContent = 'Select all + copy the box'; }
   };
-  document.body.appendChild(b);
+  b.hidden = true; document.body.appendChild(b);
+  setInterval(() => { b.hidden = keep.length === 0; }, 1000);
 })();
