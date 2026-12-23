@@ -1,7 +1,7 @@
 [
-  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.pak", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.pak", "size": 9332929, "sha1": "4056b937b7f08bf90f05e029d2739885d2d65bff"},
-  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.ucas", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.ucas", "size": 29405040, "sha1": "afd67f6679a8e5875b179abca83d0c3c73ca2cfb"},
-  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.utoc", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.utoc", "size": 137682, "sha1": "0fbdd4ed9d8bdf5f854a916d06f7802fa0c47588"},
+  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.pak", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.pak", "size": 9332863, "sha1": "5b029bc39e287db6e3dcae429ec4d286648ca258"},
+  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.ucas", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.ucas", "size": 29419680, "sha1": "81fd4bdaf69b33590c7a595f4f4e11c6c67cec5b"},
+  {"path": "/Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.utoc", "url": "Baseline_SW5/Content/Paks/Baseline_SW5-Wasm_ASTC.utoc", "size": 137682, "sha1": "56dd441b610b47d1fbfbf07c81aa5af3839506df"},
   {"path": "/Baseline_SW5/Content/Paks/global.ucas", "url": "Baseline_SW5/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
   {"path": "/Baseline_SW5/Content/Paks/global.utoc", "url": "Baseline_SW5/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"},
   {"path": "/Engine/Config/StagedBuild_Baseline_SW5.ini", "url": "Engine/Config/StagedBuild_Baseline_SW5.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
